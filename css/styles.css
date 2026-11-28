@@ -891,7 +891,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .map-svg-wrap {
   width: 100%;
-  max-width: 900px;
+  max-width: 1100px;
   margin: 0 auto;
   position: relative;
   overflow-x: auto;
@@ -900,9 +900,45 @@ h1, h2, h3, h4, h5, h6 {
 
 .map-svg-wrap svg {
   width: 100%;
-  min-width: 600px;
+  min-width: 760px;
   height: auto;
   filter: drop-shadow(0 6px 16px rgba(15, 23, 42, 0.08));
+}
+
+.world-countries path {
+  fill: #e2e8f0;
+  stroke: #cbd5e1;
+  stroke-width: 0.6;
+  transition: fill 0.25s ease, stroke 0.25s ease;
+}
+
+.world-countries path:hover {
+  fill: #ccfbf1;
+  stroke: #14b8a6;
+}
+
+/* Strategic Hub Countries (USA & India) */
+.world-countries path.US,
+.world-countries path.IN {
+  fill: #d1fae5;
+  stroke: #059669;
+  stroke-width: 0.9;
+}
+
+/* Key Regional Partner Markets */
+.world-countries path.DE,
+.world-countries path.GB,
+.world-countries path.FR,
+.world-countries path.IT,
+.world-countries path.ES,
+.world-countries path.BR,
+.world-countries path.AE,
+.world-countries path.SA,
+.world-countries path.ZA,
+.world-countries path.KE {
+  fill: #f0fdfa;
+  stroke: #99f6e4;
+  stroke-width: 0.7;
 }
 
 .map-pin {
@@ -911,7 +947,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .map-pin:hover {
-  transform: scale(1.35);
+  transform: scale(1.15);
 }
 
 .map-filter-buttons {

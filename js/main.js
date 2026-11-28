@@ -67,9 +67,14 @@ document.addEventListener('DOMContentLoaded', () => {
       const circle = pin.querySelector('circle:nth-child(2)');
       if (circle) {
         circle.setAttribute('fill', '#009688');
-        circle.setAttribute('r', '8');
+        circle.setAttribute('r', '11');
       }
     });
+
+    const usaCircle = document.getElementById('pin-usa');
+    if (usaCircle) usaCircle.setAttribute('r', '14');
+    const indiaCircle = document.getElementById('pin-india');
+    if (indiaCircle) indiaCircle.setAttribute('r', '14');
 
     document.querySelectorAll('.hub-card').forEach(card => {
       card.style.borderColor = '#e2e8f0';
@@ -78,8 +83,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const activePin = document.getElementById(`pin-${hubKey}`);
     if (activePin) {
-      activePin.setAttribute('fill', '#38bdf8');
-      activePin.setAttribute('r', '12');
+      activePin.setAttribute('fill', '#0ea5e9');
+      activePin.setAttribute('r', '18');
     }
 
     const activeCard = document.getElementById(`card-${hubKey}`);
