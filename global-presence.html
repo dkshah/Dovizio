@@ -100,8 +100,8 @@
     <div class="global-map-card">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; flex-wrap:wrap; gap:16px;">
         <div>
-          <h2 style="font-size: clamp(20px, 3vw, 24px); font-weight:800; color:#fff; margin-bottom:4px;">Global Infrastructure & Trade Routes</h2>
-          <p style="font-size:13px; color:#cbd5e1;">Click any node on the map to review regional capabilities and compliance profiles.</p>
+          <h2 style="font-size: clamp(20px, 3vw, 24px); font-weight:800; color:var(--navy-dark); margin-bottom:4px;">Global Infrastructure & Trade Routes</h2>
+          <p style="font-size:13px; color:var(--text-secondary);">Click any node on the map to review regional capabilities and compliance profiles.</p>
         </div>
         <div class="map-filter-buttons">
           <button onclick="highlightHub('usa')" class="btn-outline-white" style="font-size:12px; padding:6px 14px;">USA Hub</button>
@@ -117,57 +117,57 @@
       <div class="map-svg-wrap">
         <svg viewBox="0 0 1000 500" fill="none" xmlns="http://www.w3.org/2000/svg">
           <!-- Continents -->
-          <path d="M150 120 Q 200 100, 280 110 T 320 180 T 260 220 T 170 200 Z" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
-          <path d="M220 250 Q 280 270, 270 360 T 220 420 T 190 320 Z" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
-          <path d="M460 100 Q 550 80, 580 150 T 480 200 T 440 140 Z" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
-          <path d="M480 210 Q 560 220, 550 340 T 490 390 T 450 280 Z" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
-          <path d="M600 110 Q 750 90, 840 150 T 780 260 T 640 220 Z" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
-          <path d="M650 230 Q 700 240, 710 320 T 660 330 Z" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
-          <path d="M780 320 Q 880 310, 870 410 T 780 390 Z" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+          <path d="M150 120 Q 200 100, 280 110 T 320 180 T 260 220 T 170 200 Z" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+          <path d="M220 250 Q 280 270, 270 360 T 220 420 T 190 320 Z" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+          <path d="M460 100 Q 550 80, 580 150 T 480 200 T 440 140 Z" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+          <path d="M480 210 Q 560 220, 550 340 T 490 390 T 450 280 Z" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+          <path d="M600 110 Q 750 90, 840 150 T 780 260 T 640 220 Z" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+          <path d="M650 230 Q 700 240, 710 320 T 660 330 Z" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+          <path d="M780 320 Q 880 310, 870 410 T 780 390 Z" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
 
           <!-- High-Tech Inter-Hub Connections -->
-          <path d="M 230 160 Q 430 100, 680 270" stroke="#14b8a6" stroke-width="2.5" stroke-dasharray="5 5" opacity="0.8"/>
-          <path d="M 230 160 Q 360 120, 500 140" stroke="#14b8a6" stroke-width="1.8" stroke-dasharray="4 4" opacity="0.6"/>
-          <path d="M 680 270 Q 590 280, 510 310" stroke="#14b8a6" stroke-width="1.8" stroke-dasharray="4 4" opacity="0.6"/>
-          <path d="M 230 160 Q 220 220, 230 310" stroke="#14b8a6" stroke-width="1.8" stroke-dasharray="4 4" opacity="0.6"/>
-          <path d="M 680 270 Q 640 240, 590 210" stroke="#14b8a6" stroke-width="1.8" stroke-dasharray="4 4" opacity="0.6"/>
+          <path d="M 230 160 Q 430 100, 680 270" stroke="#009688" stroke-width="2.5" stroke-dasharray="5 5" opacity="0.8"/>
+          <path d="M 230 160 Q 360 120, 500 140" stroke="#009688" stroke-width="1.8" stroke-dasharray="4 4" opacity="0.6"/>
+          <path d="M 680 270 Q 590 280, 510 310" stroke="#009688" stroke-width="1.8" stroke-dasharray="4 4" opacity="0.6"/>
+          <path d="M 230 160 Q 220 220, 230 310" stroke="#009688" stroke-width="1.8" stroke-dasharray="4 4" opacity="0.6"/>
+          <path d="M 680 270 Q 640 240, 590 210" stroke="#009688" stroke-width="1.8" stroke-dasharray="4 4" opacity="0.6"/>
 
           <!-- USA HQ Pin -->
           <g class="map-pin" onclick="highlightHub('usa')">
-            <circle cx="230" cy="160" r="22" fill="rgba(20,184,166,0.3)"/>
-            <circle id="pin-usa" cx="230" cy="160" r="10" fill="#38bdf8"/>
-            <text x="230" y="132" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">USA HQ (Raleigh, NC)</text>
+            <circle cx="230" cy="160" r="22" fill="rgba(0,150,136,0.2)"/>
+            <circle id="pin-usa" cx="230" cy="160" r="10" fill="#009688"/>
+            <text x="230" y="132" fill="#0f172a" font-size="12" font-weight="800" text-anchor="middle">USA HQ (Raleigh, NC)</text>
           </g>
 
           <!-- India Hub Pin -->
           <g class="map-pin" onclick="highlightHub('india')">
-            <circle cx="680" cy="270" r="22" fill="rgba(20,184,166,0.3)"/>
+            <circle cx="680" cy="270" r="22" fill="rgba(0,150,136,0.2)"/>
             <circle id="pin-india" cx="680" cy="270" r="10" fill="#009688"/>
-            <text x="680" y="244" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">India R&D Hub</text>
+            <text x="680" y="244" fill="#0f172a" font-size="12" font-weight="800" text-anchor="middle">India R&D Hub</text>
           </g>
 
           <!-- Europe Pin -->
           <g class="map-pin" onclick="highlightHub('europe')">
             <circle id="pin-europe" cx="500" cy="140" r="8" fill="#009688"/>
-            <text x="500" y="122" fill="#cbd5e1" font-size="11" font-weight="700" text-anchor="middle">Europe (EU-GMP)</text>
+            <text x="500" y="122" fill="#334155" font-size="11" font-weight="700" text-anchor="middle">Europe (EU-GMP)</text>
           </g>
 
           <!-- LATAM Pin -->
           <g class="map-pin" onclick="highlightHub('latam')">
             <circle id="pin-latam" cx="230" cy="310" r="8" fill="#009688"/>
-            <text x="230" y="338" fill="#cbd5e1" font-size="11" font-weight="700" text-anchor="middle">Latin America</text>
+            <text x="230" y="338" fill="#334155" font-size="11" font-weight="700" text-anchor="middle">Latin America</text>
           </g>
 
           <!-- GCC Pin -->
           <g class="map-pin" onclick="highlightHub('gcc')">
             <circle id="pin-gcc" cx="590" cy="210" r="8" fill="#009688"/>
-            <text x="590" y="192" fill="#cbd5e1" font-size="11" font-weight="700" text-anchor="middle">GCC / MENA</text>
+            <text x="590" y="192" fill="#334155" font-size="11" font-weight="700" text-anchor="middle">GCC / MENA</text>
           </g>
 
           <!-- Africa Pin -->
           <g class="map-pin" onclick="highlightHub('africa')">
             <circle id="pin-africa" cx="510" cy="310" r="8" fill="#009688"/>
-            <text x="510" y="338" fill="#cbd5e1" font-size="11" font-weight="700" text-anchor="middle">Africa</text>
+            <text x="510" y="338" fill="#334155" font-size="11" font-weight="700" text-anchor="middle">Africa</text>
           </g>
         </svg>
       </div>
@@ -298,7 +298,7 @@
       <div class="footer-top">
         <div class="footer-brand">
           <img src="assets/logo.png" alt="Dovizio">
-          <span style="font-weight:700; color:#fff; font-size:15px;">Dovizio Pharmaceutical Solutions</span>
+          <span class="footer-brand-text">Dovizio Pharmaceutical Solutions</span>
         </div>
         <ul class="footer-links">
           <li><a href="home.html">Home</a></li>
