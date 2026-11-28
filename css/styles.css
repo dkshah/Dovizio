@@ -902,27 +902,27 @@ h1, h2, h3, h4, h5, h6 {
   width: 100%;
   min-width: 760px;
   height: auto;
-  filter: drop-shadow(0 6px 16px rgba(15, 23, 42, 0.08));
+  filter: drop-shadow(0 4px 12px rgba(15, 23, 42, 0.06));
 }
 
 .world-countries path {
-  fill: #e2e8f0;
-  stroke: #cbd5e1;
-  stroke-width: 0.6;
-  transition: fill 0.25s ease, stroke 0.25s ease;
+  fill: #cbd5e1;
+  stroke: #94a3b8;
+  stroke-width: 0.8;
+  transition: fill 0.2s ease, stroke 0.2s ease;
 }
 
 .world-countries path:hover {
-  fill: #ccfbf1;
-  stroke: #14b8a6;
+  fill: #99f6e4;
+  stroke: #0d9488;
 }
 
 /* Strategic Hub Countries (USA & India) */
 .world-countries path.US,
 .world-countries path.IN {
-  fill: #d1fae5;
+  fill: #a7f3d0;
   stroke: #059669;
-  stroke-width: 0.9;
+  stroke-width: 1.2;
 }
 
 /* Key Regional Partner Markets */
@@ -936,9 +936,9 @@ h1, h2, h3, h4, h5, h6 {
 .world-countries path.SA,
 .world-countries path.ZA,
 .world-countries path.KE {
-  fill: #f0fdfa;
-  stroke: #99f6e4;
-  stroke-width: 0.7;
+  fill: #ccfbf1;
+  stroke: #0d9488;
+  stroke-width: 1;
 }
 
 .map-pin {
