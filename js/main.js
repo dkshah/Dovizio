@@ -119,7 +119,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const name = form.fullName?.value || 'Valued Partner';
     const company = form.company?.value || 'Enterprise Partner';
     const email = form.email?.value || '';
-    const phone = form.phone?.value || 'Not provided';
+    const designation = form.designation?.value || 'Enterprise Executive';
     const region = form.region?.value || 'Global';
     const track = form.inquiryType?.value || 'General Pharmaceutical Inquiry';
     const dosageFormat = form.dosageFormat?.value || 'Not specified';
@@ -163,7 +163,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'Full Name': name,
       'Organization / Enterprise': company,
       'Corporate Email': email,
-      'Phone / WhatsApp': phone,
+      'Designation / Role': designation,
       'Target Geography': region,
       'Solution Track': track,
       'Dosage Format': dosageFormat,
