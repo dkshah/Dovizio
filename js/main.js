@@ -156,6 +156,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // FormSubmit payload
     const payload = {
       _subject: `[Dovizio RFP] ${track} — ${company} (Ref: ${refNum})`,
+      _cc: 'ninad@doviziopharma.com',
       _template: 'table',
       _captcha: 'false',
       _replyto: email,
