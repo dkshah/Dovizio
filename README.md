@@ -1,8 +1,8 @@
 # Dovizio Pharmaceutical Solutions — Corporate Presentation Ver2
 
-[![Website Preview](https://img.shields.io/badge/Platform-Dovizio%20Corporate-009688?style=for-the-badge)](https://github.com/dkshah/Dovizio)
-[![Design-System](https://img.shields.io/badge/Design%20System-Light%20Healthcare%20Teal%20%26%20Slate-009688?style=for-the-badge)](https://github.com/dkshah/Dovizio)
-[![Compliance](https://img.shields.io/badge/Compliance-US%20FDA%20%E2%80%A2%20EU--GMP%20%E2%80%A2%20WHO--GMP-14b8a6?style=for-the-badge)](https://github.com/dkshah/Dovizio)
+[![Website Preview](https://img.shields.io/badge/Platform-Dovizio%20Corporate-1b7a43?style=for-the-badge)](https://github.com/dkshah/Dovizio)
+[![Design-System](https://img.shields.io/badge/Design%20System-Botanical%20Pine%2C%20Leaf%20%26%20Lime-1b7a43?style=for-the-badge)](https://github.com/dkshah/Dovizio)
+[![Compliance](https://img.shields.io/badge/Compliance-US%20FDA%20%E2%80%A2%20EU--GMP%20%E2%80%A2%20WHO--GMP-8eb931?style=for-the-badge)](https://github.com/dkshah/Dovizio)
 
 A cohesive, modern, and empathetic 4-page corporate website and Figma-style presentation showcase for **Dovizio Pharmaceutical Solutions**. Designed around the 16-slide **Corporate Capabilities Deck Ver2** and verified corporate headquarters data.
 
@@ -15,11 +15,16 @@ A cohesive, modern, and empathetic 4-page corporate website and Figma-style pres
    - [About Us Page (`about.html`)](about.html): Enterprise profile, 100+ years combined experience, mission & vision, 4 core values, and analytical testing services.
    - [Global Presence Page (`global-presence.html`)](global-presence.html): Interactive world map, USA & India strategic hubs, European EU-GMP Annex 1 compliance, and regional trade routes (LATAM, GCC, Africa).
    - [Contact Us Page (`contact.html`)](contact.html): Global headquarters directory, executive email routing, interactive RFP / technical proposal dispatch form, and 24h SLA response guarantee.
-2. **Design System & Light Aesthetics**:
-   - **Calming Healthcare Teal**: `#009688` (Primary), `#0D9488` (Dark), `#14B8A6` (Vibrant), `#2DD4BF` (Accent)
-   - **Soft Mint / Ice Surfaces**: `#E6F4F1`, `#F0FDFA` (Light hero gradients & cards)
-   - **Authoritative Slate & Text**: `#0F172A` (Headings & Brand), `#475569` (Body Text), `#94A3B8` (Muted)
-   - **Warm Whitespace & Surfaces**: `#FFFFFF`, `#F8FAFC`, `#F1F5F9`
+2. **Design System & Botanical Life Sciences Palette**:
+   - **Primary Leaf Brand**: `#1b7a43` (Leaf Emerald)
+   - **Deep Pine Green**: `#14532d` (Hover / focus / authorial tone)
+   - **Vibrant Bio-Leaf**: `#2e9e54` (Active routes & highlights)
+   - **Botanical Lime Accent**: `#8eb931` / `#9bcb3b` (Pulsing map halo, indicator dots, GCC corridor)
+   - **Pale Sage Mist & Subtle Herbaceous Surfaces**: `#ecf3eb`, `#f2f7f0` (Badge backgrounds, hero gradients & cards)
+   - **Authoritative Forest Ink**: `#102216` (Headings, titles, brand text)
+   - **Deep Earth Slate & Sage Slate**: `#415247` (Body paragraphs), `#6f8275` (Metadata, captions, footers)
+   - **Organic Paper & Pure White**: `#f7f9f5` (Global body background), `#ffffff` (Cards, panels, modal boxes)
+   - **Soft Sage Border**: `#dce6db` (Dividers, card outlines, table borders)
    - **Typography**: Plus Jakarta Sans, high-contrast, WCAG AAA accessible hierarchies.
 3. **Full Device Responsiveness (Mobile, Tablet, iPad & Desktop)**:
    - Animated 3-bar hamburger drawer navigation below 992px (`iPad` and `Mobile`).

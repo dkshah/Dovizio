@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.map-pin').forEach(pin => {
       const circle = pin.querySelector('circle:nth-child(2)');
       if (circle) {
-        circle.setAttribute('fill', '#009688');
+        circle.setAttribute('fill', '#1b7a43');
         circle.setAttribute('r', '11');
       }
     });
@@ -77,20 +77,20 @@ document.addEventListener('DOMContentLoaded', () => {
     if (indiaCircle) indiaCircle.setAttribute('r', '14');
 
     document.querySelectorAll('.hub-card').forEach(card => {
-      card.style.borderColor = '#e2e8f0';
+      card.style.borderColor = '#dce6db';
       card.style.backgroundColor = '#ffffff';
     });
 
     const activePin = document.getElementById(`pin-${hubKey}`);
     if (activePin) {
-      activePin.setAttribute('fill', '#0ea5e9');
+      activePin.setAttribute('fill', '#8eb931');
       activePin.setAttribute('r', '18');
     }
 
     const activeCard = document.getElementById(`card-${hubKey}`);
     if (activeCard) {
-      activeCard.style.borderColor = '#009688';
-      activeCard.style.backgroundColor = '#f0fdfa';
+      activeCard.style.borderColor = '#1b7a43';
+      activeCard.style.backgroundColor = '#f2f7f0';
       activeCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
   };
@@ -99,13 +99,13 @@ document.addEventListener('DOMContentLoaded', () => {
   // --- Dosage Form Matrix Interactive Details ---
   window.selectDosageForm = function(dosageType) {
     document.querySelectorAll('.dosage-card').forEach(c => {
-      c.style.borderColor = '#e2e8f0';
+      c.style.borderColor = '#dce6db';
       c.style.backgroundColor = '#ffffff';
     });
     const selected = document.getElementById(`dosage-${dosageType}`);
     if (selected) {
-      selected.style.borderColor = '#009688';
-      selected.style.backgroundColor = '#f0fdfa';
+      selected.style.borderColor = '#1b7a43';
+      selected.style.backgroundColor = '#f2f7f0';
     }
   };
 
@@ -143,11 +143,11 @@ document.addEventListener('DOMContentLoaded', () => {
     if (modalRef) modalRef.innerText = refNum;
     if (modalSummary) {
       modalSummary.innerHTML = `
-        <div style="margin-bottom:6px;"><strong>Solution Track:</strong> <span style="color:#009688; font-weight:700;">${track}</span></div>
+        <div style="margin-bottom:6px;"><strong>Solution Track:</strong> <span style="color:#1b7a43; font-weight:700;">${track}</span></div>
         <div style="margin-bottom:6px;"><strong>Enterprise:</strong> ${company} (${region})</div>
-        <div style="margin-bottom:6px;"><strong>Corporate Email:</strong> <a href="mailto:${email}" style="color:#009688;">${email}</a></div>
+        <div style="margin-bottom:6px;"><strong>Corporate Email:</strong> <a href="mailto:${email}" style="color:#1b7a43;">${email}</a></div>
         <div style="margin-bottom:6px;"><strong>Dosage Format:</strong> ${dosageFormat}</div>
-        <div style="margin-top:10px; padding-top:8px; border-top:1px dashed #cbd5e1; font-size:12px; color:#64748b;">
+        <div style="margin-top:10px; padding-top:8px; border-top:1px dashed #dce6db; font-size:12px; color:#6f8275;">
           <em>Our Business Development committee at Raleigh, NC will review your specifications and respond within 24 business hours.</em>
         </div>
       `;
