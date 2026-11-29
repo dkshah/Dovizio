@@ -101,8 +101,22 @@ Open `http://localhost:8000` in your web browser. You can also simply double-cli
 
 ---
 
-## 🌐 Deploy to GitHub Pages
+## 🌐 Deploy to GitHub Pages & Custom Domain (`doviziopharma.com`)
 
-1. In your repository on GitHub (`https://github.com/dkshah/Dovizio`), navigate to **Settings** > **Pages**.
-2. Under **Build and deployment** > **Branch**, select `main` branch and `/ (root)` folder.
-3. Click **Save**. Your site will be live at `https://dkshah.github.io/Dovizio/`.
+1. **Repository Pages Setup**:
+   - In GitHub repository (`https://github.com/dkshah/Dovizio`), navigate to **Settings** > **Pages**.
+   - Under **Build and deployment** > **Branch**, select `main` branch and `/ (root)` folder, then click **Save**.
+   - Under **Custom domain**, enter `doviziopharma.com` (configured via root `CNAME` file).
+   - Once DNS propagates, check **Enforce HTTPS**.
+   - Any visits to `https://dkshah.github.io/Dovizio/` will automatically redirect (301) to `https://doviziopharma.com/`.
+
+2. **Cloudflare DNS & Free HTTPS Configuration**:
+   - In Cloudflare dashboard, add the domain `doviziopharma.com` (Free Plan).
+   - Add Apex **A Records** pointing to GitHub Pages IP addresses:
+     - `185.199.108.153`
+     - `185.199.109.153`
+     - `185.199.110.153`
+     - `185.199.111.153`
+   - Add **CNAME Record**: `www` pointing to `dkshah.github.io`.
+   - In Cloudflare **SSL/TLS** settings, set encryption mode to **Full** (prevents redirect loops).
+   - In **Edge Certificates**, enable **Always Use HTTPS** and **Automatic HTTPS Rewrites**.
